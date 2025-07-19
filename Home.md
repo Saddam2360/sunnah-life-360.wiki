@@ -1,10 +1,22 @@
-Welcome to the sunnah-life-360 wiki!
-[Security-License.md](https://github.com/user-attachments/files/21329799/Security-License.md)
-[Admin-Panel.md](https://github.com/user-attachments/files/21329801/Admin-Panel.md)
-[Contribution-Guide.md](https://github.com/user-attachments/files/21329804/Contribution-Guide.md)
-[Donation-Integration.md](https://github.com/user-attachments/files/21329807/Donation-Integration.md)
-[Features.md](https://github.com/user-attachments/files/21329810/Features.md)
-[Folder-Structure.md](https://github.com/user-attachments/files/21329813/Folder-Structure.md)
-[Home.md](https://github.com/user-attachments/files/21329816/Home.md)
-[Installation-Guide.md](https://github.com/user-attachments/files/21329819/Installation-Guide.md)
-[Multilingual-Support.md](https://github.com/user-attachments/files/21329820/Multilingual-Support.md)
+# 📖 Sunnah Life 360 – Project Wiki
+
+Welcome to the **Sunnah Life 360** Wiki!
+
+This project is a comprehensive Islamic lifestyle app rooted in prophetic traditions (Sunnah), offering tools for spiritual, physical, and communal wellbeing.
+
+---
+
+## 📚 Quick Links
+
+- 🔐 [Security & License](Security-License.md)
+- 🛠️ [Admin Panel Guide](Admin-Panel.md)
+- 🤝 [Contribution Guide](Contribution-Guide.md)
+- 💳 [Donation Integration](Donation-Integration.md)
+- ⚙️ [Features Overview](Features.md)
+- 📁 [Folder Structure](Folder-Structure.md)
+- 🏠 [Installation Guide](Installation-Guide.md)
+- 🌍 [Multilingual Support](Multilingual-Support.md)
+
+---
+
+Feel free to explore, contribute, and help us build this platform for the betterment of the Ummah. 💚
